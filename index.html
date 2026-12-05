@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050B1E">
+  <meta name="description" content="A centralized KPI dashboard designed to bring scattered data together, simplify performance analysis, and support informed decisions.">
+  <title>A-Spec — Better Data. Smarter Decisions.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/content.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <header class="toolbar">
+    <button type="button" id="home" data-text="home">Home</button>
+    <div class="language-control">
+      <label for="language" data-text="language">Language</label>
+      <select id="language"><option value="en" lang="en" data-label="english" aria-label="English">EN</option><option value="ko" lang="ko" data-label="korean" aria-label="Korean">KO</option></select>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-orbit" aria-hidden="true"></div>
+      <div class="hero-copy">
+        <p class="eyebrow" data-text="eyebrow">SENIOR PROJECT · KPI DASHBOARD</p>
+        <h1 id="hero-title">A-Spec</h1>
+        <p class="slogan" data-text="slogan"><span class="slogan-line">Better Data.</span> <span class="slogan-line">Smarter Decisions.</span></p>
+        <p class="hero-intro" data-text="intro">A centralized KPI dashboard designed to bring scattered data together, simplify performance analysis, and support informed decisions.</p>
+      </div>
+      <a class="scroll-cue" href="#explore"><span data-text="scroll">Scroll to explore</span><span class="scroll-line" aria-hidden="true"></span></a>
+    </section>
+    <section id="explore" aria-label="Explore the project" data-label="explore">
+      <nav class="galaxy" aria-label="Project sections" data-label="navigation">
+        <div class="galaxy-heading"><h2 data-text="journey">Explore the journey</h2><p data-text="choose">Select a node to explore the project</p></div>
+        <div class="orbit-stage">
+          <div class="orbit-path" aria-hidden="true"></div>
+          <div class="satellite-path" aria-hidden="true"></div>
+          <button type="button" class="node central" data-section="overview" aria-controls="content" aria-pressed="false"><span data-node="overview">A-Spec</span></button>
+          <button type="button" class="node phase planning" data-section="planning" aria-controls="content" aria-pressed="false"><span data-node="planning">Planning</span></button>
+          <button type="button" class="node phase analysis" data-section="analysis" aria-controls="content" aria-pressed="false"><span data-node="analysis">Analysis</span></button>
+          <button type="button" class="node phase design" data-section="design" aria-controls="content" aria-pressed="false"><span data-node="design">Design</span></button>
+          <button type="button" class="node phase development" data-section="development" aria-controls="content" aria-pressed="false"><span data-node="development">Development</span></button>
+          <button type="button" class="node phase testing" data-section="testing" aria-controls="content" aria-pressed="false"><span data-node="testing">Testing</span></button>
+          <button type="button" class="node phase maintain" data-section="maintain" aria-controls="content" aria-pressed="false"><span data-node="maintain">Maintain &amp; Improve</span></button>
+          <button type="button" class="node satellite" data-section="about" aria-controls="content" aria-pressed="false"><span data-node="about">About Us</span></button>
+        </div>
+        <p class="orbit-caption" data-text="cycle">A continuous cycle of learning, building, and improving.</p>
+      </nav>
+      <article id="content" aria-labelledby="content-title" hidden></article>
+    </section>
+  </main>
+</body>
+</html>
