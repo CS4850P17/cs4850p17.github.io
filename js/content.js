@@ -1,10 +1,10 @@
-/* Approved local copy from CONTENT.md. Layout instructions are not visitor-facing. */
+/* Approved local copy from CONTENT.md, with updated project and team information. */
 window.ASPEC_CONTENT = {
   "en": {
     "ui": {
       "home": "Home",
       "language": "Language",
-      "eyebrow": "SENIOR PROJECT · KPI DASHBOARD",
+      "eyebrow": "P17 · TEAM 3 · CS 4850 · FALL 2026",
       "slogan": "Better Data. Smarter Decisions.",
       "intro": "A centralized KPI dashboard designed to bring scattered data together, simplify performance analysis, and support informed decisions.",
       "scroll": "Scroll to explore",
@@ -15,7 +15,15 @@ window.ASPEC_CONTENT = {
       "cycle": "A continuous cycle of learning, building, and improving.",
       "description": "A centralized KPI dashboard designed to bring scattered data together, simplify performance analysis, and support informed decisions.",
       "english": "English",
-      "korean": "Korean"
+      "korean": "Korean",
+      "projectTitle": "Integrated Production KPI Dashboard for Module Manufacturing",
+      "university": "Kennesaw State University",
+      "sourceCode": "Source Code",
+      "finalReport": "Final Report",
+      "watchDemo": "Watch Demo",
+      "demoTitle": "A-Spec Project Demo",
+      "closeDemo": "Close",
+      "watchYoutube": "Watch on YouTube"
     },
     "sections": {
       "overview": {
@@ -447,24 +455,24 @@ window.ASPEC_CONTENT = {
             "variant": "team",
             "items": [
               {
-                "title": "Kay",
-                "initial": "K",
-                "text": "Project Team Member"
+                "title": "Saja Plath",
+                "initial": "SP",
+                "text": "Power BI Developer"
               },
               {
-                "title": "Khoa",
-                "initial": "K",
-                "text": "Project Team Member"
+                "title": "Khoa Tran",
+                "initial": "KT",
+                "text": "Python Developer"
               },
               {
-                "title": "Saja",
-                "initial": "S",
-                "text": "Project Team Member"
+                "title": "Kaylie Le",
+                "initial": "KL",
+                "text": "Documentation & Software Testing"
               },
               {
-                "title": "Leandro",
-                "initial": "L",
-                "text": "Project Team Member"
+                "title": "Leandro Cherulli",
+                "initial": "LC",
+                "text": "SQL Developer"
               }
             ]
           },
@@ -492,7 +500,7 @@ window.ASPEC_CONTENT = {
     "ui": {
       "home": "홈",
       "language": "언어",
-      "eyebrow": "졸업 프로젝트 · KPI 대시보드",
+      "eyebrow": "P17 · 3팀 · CS 4850 · 2026년 가을",
       "slogan": "더 나은 데이터. 더 현명한 의사결정.",
       "intro": "분산된 데이터를 한곳에 모아 성과 분석을 간소화하고 합리적인 의사결정을 지원하도록 설계된 통합 KPI 대시보드입니다.",
       "scroll": "스크롤하여 자세히 보기",
@@ -503,7 +511,15 @@ window.ASPEC_CONTENT = {
       "cycle": "배우고, 만들고, 개선하는 지속적인 과정입니다.",
       "description": "분산된 데이터를 한곳에 모아 성과 분석을 간소화하고 합리적인 의사결정을 지원하도록 설계된 통합 KPI 대시보드입니다.",
       "english": "영어",
-      "korean": "한국어"
+      "korean": "한국어",
+      "projectTitle": "모듈 제조를 위한 통합 생산 KPI 대시보드",
+      "university": "Kennesaw State University",
+      "sourceCode": "소스 코드",
+      "finalReport": "최종 보고서",
+      "watchDemo": "데모 보기",
+      "demoTitle": "A-Spec 프로젝트 데모",
+      "closeDemo": "닫기",
+      "watchYoutube": "YouTube에서 보기"
     },
     "sections": {
       "overview": {
@@ -935,24 +951,24 @@ window.ASPEC_CONTENT = {
             "variant": "team",
             "items": [
               {
-                "title": "Kay",
-                "initial": "K",
-                "text": "프로젝트 팀원"
+                "title": "Saja Plath",
+                "initial": "SP",
+                "text": "Power BI 개발자"
               },
               {
-                "title": "Khoa",
-                "initial": "K",
-                "text": "프로젝트 팀원"
+                "title": "Khoa Tran",
+                "initial": "KT",
+                "text": "Python 개발자"
               },
               {
-                "title": "Saja",
-                "initial": "S",
-                "text": "프로젝트 팀원"
+                "title": "Kaylie Le",
+                "initial": "KL",
+                "text": "문서화 및 소프트웨어 테스트"
               },
               {
-                "title": "Leandro",
-                "initial": "L",
-                "text": "프로젝트 팀원"
+                "title": "Leandro Cherulli",
+                "initial": "LC",
+                "text": "SQL 개발자"
               }
             ]
           },

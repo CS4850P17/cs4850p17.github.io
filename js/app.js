@@ -226,6 +226,28 @@
     syncMeasurements();
   }
 
+  const demo = document.querySelector('#demo-modal');
+  const demoPlayer = document.querySelector('#demo-player');
+  document.querySelector('#watch-demo').addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    demo.showModal();
+    document.body.classList.add('demo-open');
+    const player = make('iframe');
+    player.src = 'https://www.youtube.com/embed/hiYef2VjGIQ?autoplay=1&rel=0';
+    player.title = copy().ui.demoTitle;
+    player.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+    demoPlayer.replaceChildren(player);
+  });
+  document.querySelector('#close-demo').addEventListener('click', () => demo.close());
+  // Native dialog handles Escape, focus trapping, and restoring the opener's focus.
+  demo.addEventListener('close', () => {
+    demoPlayer.replaceChildren();
+    document.body.classList.remove('demo-open');
+  });
+
   nodes.forEach(node => node.addEventListener('click', () => selectSection(node.dataset.section)));
   language.addEventListener('change', () => {
     state.language = language.value;

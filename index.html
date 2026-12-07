@@ -26,10 +26,18 @@
     <section class="hero" id="hero" aria-labelledby="hero-title">
       <div class="hero-orbit" aria-hidden="true"></div>
       <div class="hero-copy">
-        <p class="eyebrow" data-text="eyebrow">SENIOR PROJECT · KPI DASHBOARD</p>
+        <p class="eyebrow" data-text="eyebrow">P17 · TEAM 3 · CS 4850 · FALL 2026</p>
         <h1 id="hero-title">A-Spec</h1>
         <p class="slogan" data-text="slogan"><span class="slogan-line">Better Data.</span> <span class="slogan-line">Smarter Decisions.</span></p>
+        <p class="project-title" data-text="projectTitle">Integrated Production KPI Dashboard for Module Manufacturing</p>
+        <p class="project-university" data-text="university">Kennesaw State University</p>
+        <p class="project-team">Saja Plath, Khoa Tran, Kaylie Le, Leandro Cherulli</p>
         <p class="hero-intro" data-text="intro">A centralized KPI dashboard designed to bring scattered data together, simplify performance analysis, and support informed decisions.</p>
+        <div class="hero-resources">
+          <a class="resource-button" href="https://github.com/CS4850P17/4850-KPI-Dashboard" target="_blank" rel="noopener noreferrer" data-text="sourceCode">Source Code</a>
+          <a class="resource-button" href="assets/documents/P17%2003%20-%20KPI%20Dashboard%20-%20FinalReport.pdf" target="_blank" rel="noopener noreferrer" data-text="finalReport">Final Report</a>
+          <a class="resource-button resource-primary" id="watch-demo" href="https://youtu.be/hiYef2VjGIQ" aria-haspopup="dialog" aria-controls="demo-modal" data-text="watchDemo">Watch Demo</a>
+        </div>
       </div>
       <a class="scroll-cue" href="#explore"><span data-text="scroll">Scroll to explore</span><span class="scroll-line" aria-hidden="true"></span></a>
     </section>
@@ -53,5 +61,13 @@
       <article id="content" aria-labelledby="content-title" hidden></article>
     </section>
   </main>
+  <dialog id="demo-modal" aria-labelledby="demo-title">
+    <div class="demo-header">
+      <h2 id="demo-title" data-text="demoTitle">A-Spec Project Demo</h2>
+      <button type="button" id="close-demo" data-text="closeDemo" autofocus>Close</button>
+    </div>
+    <div class="demo-video" id="demo-player"></div>
+    <p class="demo-fallback"><a href="https://youtu.be/hiYef2VjGIQ" target="_blank" rel="noopener noreferrer" data-text="watchYoutube">Watch on YouTube</a></p>
+  </dialog>
 </body>
 </html>
